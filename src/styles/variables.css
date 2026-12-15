@@ -1,0 +1,44 @@
+/* ==========================================================================
+   truVOX — Design Tokens & CSS Variables
+   Preserves the original truVOX civic casework palette, typography, and radii.
+   ========================================================================== */
+
+:root {
+  /* Brand & Structural Palette */
+  --ink-navy: #142A32;
+  --deep-teal: #1E5962;
+  --muted-teal: #3D7C7D;
+  --warm-paper: #F5F3EE;
+  --white: #FFFFFF;
+  --soft-slate: #E5E9E8;
+  --body-text: #26343A;
+  --secondary-text: #69777B;
+  --amber: #C58A4A;
+  --success: #34765C;
+  --danger: #A94F49;
+  --border: #D8DEDA;
+  --border-divider: #D8DEDA;
+
+  /* Tinted semantic surfaces (restrained, paper-safe) */
+  --amber-bg: #FAF3EA;
+  --success-bg: #EDF5F1;
+  --danger-bg: #F9EFEF;
+  --teal-bg: #ECF4F4;
+  --navy-subtle: #1C3842;
+
+  /* Typography */
+  --font-heading: 'Manrope', 'Noto Sans Bengali', Arial, sans-serif;
+  --font-body: 'Inter', 'Noto Sans Bengali', Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Spacing & Radii */
+  --radius-xs: 3px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+
+  /* Borders & Subtle Elevation */
+  --border-hairline: 1px solid var(--border);
+  --shadow-popover: 0 4px 16px rgba(20, 42, 50, 0.08);
+  --transition-fast: 140ms ease;
+}
